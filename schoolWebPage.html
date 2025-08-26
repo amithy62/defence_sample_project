@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>school Management Website</title>
+        <style>
+             
+            /* body {
+            background-image: url('school.png'); /* 👈 Path to your image */
+            /*background-size: cover;                 /* Scale image to cover entire background */
+           /* background-repeat: no-repeat;           /* Don't repeat the image */
+           /* background-position: center center;     /* Center the image */
+            /*height: 100vh;                          /* Full height of the browser window */
+            /*margin: 0;                              /* Remove default margin */
+           /* }
+            
+            /*These styles apply to the entire page*/
+            body{
+                margin: 0; /*Remove default margin*/
+                font-family: Arial, Helvetica, sans-serif;/*Changes default font*/
+                background-color: rgb(224, 215, 220);/*Sets background color*/
+                color: rgb(30, 8, 109);/*Default text color*/
+                
+
+            }
+            /*These styles apply to the header */
+            header{
+                background: #d9d9d9;
+                color: rgb(1, 6, 8);
+                text-align: center;/*center align the text*/
+                padding: 10px;/*Space inside the header*/
+                font-size: large;
+                
+            }
+            nav{
+                background: pink;
+                display: flex;/*Flexbox used for horizonal layout*/
+                justify-content: center;
+                padding: 5px;/*Centres item horizontally*/
+            }
+            nav a{
+                color: rgb(129, 168, 21);
+                text-decoration: none;/*Remove underline*/
+                margin: 0 40px;/*Space out links*/
+                font-weight: bold;/*bold text*/
+            }
+            nav a:hover{
+                color: black;/*hover effect changes link color*/
+            }
+            .hero{          /*.hero is used to reference hero class*/
+                background: url("https://i.pinimg.com/736x/a3/3f/66/a33f66bc79f68cbf1da36243b232b709.jpg")
+                            center;
+                background-size: 100% 100%;
+                color: black;
+                text-align: center;
+                padding: 50px 40px;
+            }
+            .hero h1{
+                font-size: 48px;
+            }
+            .hero button{
+                padding: 10px;
+                background: rgb(226, 171, 21);
+                border: none;
+                color:white;
+                border-radius: 6px; /*Rounded Corners*/
+                cursor: pointer; /*Shows pointer on hover*/
+                transition: background 0.3s;
+            }
+            .hero button:hover{background: rgba(4, 172, 74, 0.644);}
+            .Facilities{
+                display: grid;/*CSS Grid for equal columns*/
+                grid-template-columns: repeat(3,1fr);/*3 equal columns*/
+                gap: 15px;/*Space between grid items*/
+                margin: 20px 0;
+            }
+            .card{
+                background: wheat;
+                padding: 5px;
+                margin: 80px;
+                border-radius: 10px;
+                text-align: center;
+                transition: transform 0.3s;
+                
+           }
+           .card:hover{transform:scale(1.05)}/*card zooms on hover*/
+           .lists{
+            display: flex;
+            justify-content: space-evenly;
+            margin: 30px 0 0;
+           }
+
+           table{
+                width: 100%; /*Table width*/
+                border-collapse: collapse; /*Merges table borders*/
+                margin: 20px;
+                background: #d9d9d9;
+           }
+           th,td{
+            padding: 10px;
+            text-align: center;
+           }
+           th{
+            background: palevioletred;/*Heading Styling*/
+           }
+           .student{
+            text-align: center;
+           }
+
+           /*------FORM-----*/
+           form{
+            background: #d9d9d9;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+           }
+           form label{
+            display: block;
+            margin: 10px 0 5px;
+           }
+           form input, form select, form textarea{
+                width: 100%;
+                padding: 10px;
+                margin-bottom: 10px;
+                border-radius: 5px;
+                border: 1px solid;
+                resize: none;
+
+           }
+           form input [type="radio"],form input[type="checkbox"]{
+                width: auto;margin-right: 5px;
+           }
+
+           form button{
+                background: rgb(255, 47, 116);
+                color: whitesmoke;
+                padding: 10px;
+                border: none;
+                border-radius: 10px;
+                cursor: pointer;
+                width: 100%;
+                transition: background 03s;
+           }
+           form button:hover{background: green;}
+           h2{
+            text-align: center;
+           }
+
+           aside {
+                background: skyblue;
+                padding: 15px;
+                margin-top: 30px;
+                border-left: 4px solid dark darkcyan; /*border-left is for changes of left border*/
+
+           }
+           /*aside {
+             width: 100%;
+            overflow: hidden;
+            background-color: #f9f9f9;
+            border: 1px solid #ccc;
+             padding: 10px;
+             box-sizing: border-box;
+                }*/
+           .scrolling-text {
+            display: inline-flex;
+            white-space: nowrap;
+            animation: scrollLeftRight 20s linear infinite;
+            font-weight: bold;
+           }
+
+            @keyframes scrollLeftRight {
+             0% {
+            transform: translateX(10vw);
+            }
+            100% {
+             transform: translateX(80vw);
+            }
+             }
+        </style>
+
+    </head>
+    <body>
+       
+        <header>
+
+        <h1><b><i>Valsura Gurukul Sanstha</i></b></h1>
+        <h1><b><i>वलसुरा गुरुकुल संस्था</i></b></h1>
+        <p><b>Learn today,Lead Tommorow</b></p>
+        </header>
+        <nav>
+            <a href="https://www.google.com" target="_blank">Home</a>
+            <a href="https://www.google.com">Students</a>
+            <a href="https://www.google.com">Teachers</a>
+            <a href="https://www.google.com">Results</a>
+            <a href="https://www.google.com">Library</a>
+        </nav>
+
+        <section class="hero"><!--Groups Contents-->
+            <h1>Welcome Students</h1>
+            <p>Explore acdemics,sports, and activities</p>
+            <button>Get started</button>
+        </section><!--It is used to create buttons-->
+        <!--DIV:Generic Container for grouping-->
+        <div class="Facilities">
+            <div class="card">
+                <h3>Library</h3>
+                <p>Thousands of Ebooks</p>
+            </div>
+            <div class="card">
+                <h3>Sports</h3>
+                <p>Indoor and Outdoor Facilities</p>
+            </div>
+            <div class="card">
+                <h2>Computer Lab</h2>
+                <p>Modern IT Labs for coding and AIML</p>
+            </div>
+        </div>
+
+        <div class="lists">
+            <div>  
+                <h3>Subject Offered</h3>
+                <ul>
+                    <li>Maths</li>
+                    <li>Science</li>
+                    <li>English</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Top 3 rules</h3>
+                <ol>
+                    <li>Be on time</li>
+                    <li>Respect Teachers and Classmates</li>
+                    <li>Work hard and stay honest</li>
+                </ol>
+            </div>
+
+        </div>
+
+
+        
+        <h2 class="student"><u>Students Record</u></h2>
+        <table border="1">
+            <thead>
+                <tr> 
+                    <th>Roll Number</th>
+                    <th>Name</th>
+                    <th>Performance</th>
+                </tr>   
+            </thead>
+            <tr>
+                <td>101</td>
+                <td>Rohit</td>
+                <td>Good</td>   
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Bhusan</td>
+                <td>Excellent</td>
+            </tr>
+                <td>103</td>
+                <td>Dharmendra</td>
+                <td>Average</td>
+        </table>
+
+        <h2>Admission Form</h2>
+        <form>
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter Your Name">
+            <label>Email:</label>
+            <input type="email" placeholder="Enter YourEmail">
+            <label>Password:</label>
+            <input type="password" placeholder="Enter your Password">
+            <label>Gender:</label>
+            <input type="radio" name="Gender">Male
+            <input type="radio" name="Gender">Female
+
+            
+            <label>Hobbies:</label>
+            <input type="checkbox">Sports
+            <input type="checkbox">Reading
+            <input type="checkbox">Music
+            <input type="checkbox">Cycling
+
+            <label>Upload Photo:</label>
+            <input type="file">
+
+            <label>DOB</label>
+            <input type="date">
+
+            
+            <label>Class:</label>
+            <select>
+                <option>8</option>
+                <option>9</option>
+                <option>10</option>
+            </select>
+            
+            <label>Range(Intrest in studies 1-10)</label>
+            <input type="Range" min="1" max="10">
+
+            
+            <label>Message</label>
+            <textarea rows="3"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+        <!--ASIDE: For side content, notice or advertisement-->
+        <aside>
+            <h3>Notice Board</h3>
+            <p class="scrolling-text">Annual Day will be held on 31st December</p>
+        </aside>
+    </body>
+</html>
